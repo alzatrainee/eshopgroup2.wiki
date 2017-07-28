@@ -50,6 +50,8 @@ Další požadavky.
 
 # Návrh
 
+##Technologie
+
 Použité technologie – Backend
 * ASP.NET Core MVC 1.0.0
 * MSSQL Server
@@ -63,6 +65,7 @@ Použité technologie – Frontend
 * Typescript
 * Bootstrap Framework 3.3.7
 
+##Moduly
 
 # Implementace
 
