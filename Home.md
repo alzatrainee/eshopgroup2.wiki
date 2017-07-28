@@ -1,6 +1,6 @@
 # Úvod
 
-Dokumentace projektu ESHOP pro TRAINEE program.
+Tento dokument slouží jako dokumentace k projektu ESHOP pro TRAINEE program skupiny 2. Cílem projektu je vytvoření jednoduchého eshopu v rámci stáže ve společnosti Alza. Dokumentace je dělena do několika částí: Popis projektu, Požadavky zadavatele, Analýza a Design.
 
 # Požadavky 
 
@@ -10,8 +10,8 @@ Dokumentace projektu ESHOP pro TRAINEE program.
 
 Požadavky na funkcionalitu.
 
-- Přihlašován uživatelů
-- Odhlašován uživatelů
+- Přihlašování uživatelů
+- Odhlašování uživatelů
 - Změna údajů uživatele
 
 **U**sability
