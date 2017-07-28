@@ -1,6 +1,6 @@
 # Úvod
 
-Tento dokument slouží jako dokumentace k projektu ESHOP pro TRAINEE program skupiny 2. Cílem projektu je vytvoření jednoduchého eshopu v rámci stáže ve společnosti Alza. Dokumentace je dělena do několika částí: Popis projektu, Požadavky zadavatele, Analýza a Design.
+Tento dokument slouží jako dokumentace k projektu ESHOP pro TRAINEE program skupiny 2. Cílem projektu je vytvoření jednoduchého eshopu v rámci stáže ve společnosti Alza. Dokumentace je dělena do několika částí: Popis projektu, Požadavky zadavatele, Analýza a Návrh.
 
 # Požadavky 
 
@@ -46,11 +46,22 @@ Další požadavky.
 
 # Analýza
 
-DOPLNIT 
+ 
 
 # Návrh
 
-DOPLNIT
+Použité technologie – Backend
+* ASP.NET Core MVC 1.0.0
+* MSSQL Server
+
+Použité technologie – Frontend
+* HTML 5
+* CSS 3
+* SASS
+* Javascript
+* Jquery 2.2.0
+* Typescript
+* Bootstrap Framework 3.3.7
 
 # Implementace
 
