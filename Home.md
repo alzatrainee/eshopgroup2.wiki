@@ -59,7 +59,7 @@ V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza
 Alza.Core.Identity je upravenou verzí ASP.NET Identity. Umožňuje registraci, přihlášení a odhlášení uživatele, vyhledání dle e-mailu apod. Kromě toho je pro náš projekt důležitý parametr user.Id, pomocí něhož je ASP.NET profil navázán na UserProfile s dodatečnými údaji.
 
 ## Moduly Trainee.Core a Trainee.User
-![Schéma](http://imgur.com/a/NWguj)
+![Schéma](http://www.imgur.com/a/NWguj)
 
 ## Technologie
 
