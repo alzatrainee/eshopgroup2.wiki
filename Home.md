@@ -53,6 +53,10 @@ Další požadavky.
 
 # Návrh
 
+## Moduly Alza.Core.Module a Alza.Core.Identity
+V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza.Core.Module obsahuje pouze [DTO](https://en.wikipedia.org/wiki/Data_transfer_object)
+určený pro předávání dat mezi service a controllery, který zároveň poskytuje informace o případných chybách.
+
 ## Technologie
 
 Použité technologie – Backend
