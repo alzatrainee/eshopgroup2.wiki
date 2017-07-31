@@ -59,7 +59,7 @@ V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza
 Alza.Core.Identity je upravenou verzí ASP.NET Identity. Umožňuje registraci, přihlášení a odhlášení uživatele, vyhledání dle e-mailu apod. Kromě toho je pro náš projekt důležitý parametr user.Id, pomocí něhož je ASP.NET profil navázán na UserProfile s dodatečnými údaji.
 
 ## Moduly Trainee.Core a Trainee.User
-Pro přístup k databázi je použit repository pattern. Repozitáře poskytují metody pro CRUD operace, které jsou následně využívány UserService pro implementaci business logiky.
+Pro přístup k databázi je použit repository pattern. Repozitáře poskytují metody pro CRUD operace, které jsou následně využívány UserService a CountryService pro implementaci business logiky.
 
 ![Schéma](http://i.imgur.com/cuoNGyI.png)
 
