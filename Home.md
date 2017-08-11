@@ -54,8 +54,7 @@ Další požadavky.
 # Návrh
 
 ## Moduly Alza.Core.Module a Alza.Core.Identity
-V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza.Core.Module obsahuje pouze [DTO](https://en.wikipedia.org/wiki/Data_transfer_object)
-, určený pro předávání dat mezi service a controllery, který zároveň poskytuje informace o případných chybách.
+V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza.Core.Module obsahuje pouze [DTO](https://en.wikipedia.org/wiki/Data_transfer_object), určený pro předávání dat mezi service a controllery, který zároveň poskytuje informace o případných chybách. DTO jsme převedli do generické podoby AlzaAdminDTO<TObj>, což umožňuje přístup k datům bez nutného přetypování.
 Alza.Core.Identity je upravenou verzí ASP.NET Identity. Umožňuje registraci, přihlášení a odhlášení uživatele, vyhledání dle e-mailu apod. Kromě toho je pro náš projekt důležitý parametr user.Id, pomocí něhož je ASP.NET profil navázán na UserProfile s dodatečnými údaji.
 
 ## Moduly Trainee.Core a Trainee.User
@@ -64,6 +63,10 @@ Pro přístup k databázi je použit repository pattern. Repozitáře poskytují
 ![Schéma](http://i.imgur.com/cuoNGyI.png)
 
 Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachází v Identity profilu. Tabulka ProfileState obsahuje seznam stavů profilu – v aplikaci pracujeme se stavy "Complete" a "Incomplete" (pokud je profil neúplný, nelze odeslat objednávku), při rozšíření by bylo například možné přidat stav "Deleted". Tabulka Country obsahuje seznam většiny zemí.
+
+## Moduly Trainee.Catalogue a Trainee.Business
+
+
 ## Technologie
 
 Použité technologie – Backend
@@ -78,8 +81,6 @@ Použité technologie – Frontend
 * jQuery 2.2.0
 * Typescript
 * Bootstrap Framework 3.3.7
-
-## Moduly
 
 # Implementace
 
