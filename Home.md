@@ -65,7 +65,7 @@ Pro přístup k databázi je použit repository pattern. Repozitáře poskytují
 Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachází v Identity profilu. Tabulka ProfileState obsahuje seznam stavů profilu – v aplikaci pracujeme se stavy "Complete" a "Incomplete" (pokud je profil neúplný, nelze odeslat objednávku), při rozšíření by bylo například možné přidat stav "Deleted". Tabulka Country obsahuje seznam většiny zemí.
 
 ## Moduly Trainee.Catalogue a Trainee.Business
-
+V Modulu Trainee.Catalogue jsou uloženy základní entity, které se týkají samotných produktů; v tabulce Trainee.Business jsou pak rozšiřující entity – Reviews, CategoryRelationships a ProductRatings. Tabulka Reviews obsahuje seznam hodnocení produktů uživateli, jednotlivá hodnocení lze jednoznačně identifikovat pomocí UserId a ProductId. CategoryRelationships a ProductRatings jsou na úrovni databáze reprezentovány database view. CategoryRelationships obsahuje seznam vztahů otec-potomek mezi kategoriemi a umožňuje vypsání všech produktů, které náleží do jednotlivých podkategorií. V ProductRatings se pro každý produkt nachází jeden řádek s průměrným hodnocením. Pokud produkt nebyl ohodnocen žádným uživatelem, hodnota v příslušném řádku je null.
 
 ## Technologie
 
