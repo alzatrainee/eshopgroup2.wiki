@@ -67,6 +67,8 @@ Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachá
 ## Moduly Trainee.Catalogue a Trainee.Business
 V Modulu Trainee.Catalogue jsou uloženy základní entity, které se týkají samotných produktů; v tabulce Trainee.Business jsou pak rozšiřující entity – Reviews, CategoryRelationships a ProductRatings.
 
+![svg](http://svgshare.com/i/2Zj.svg)
+
 Tabulka Reviews obsahuje seznam hodnocení produktů uživateli, jednotlivá hodnocení lze jednoznačně identifikovat pomocí UserId a ProductId. CategoryRelationships a ProductRatings jsou na úrovni databáze reprezentovány database view. CategoryRelationships obsahuje seznam vztahů otec-potomek mezi kategoriemi a umožňuje vypsání všech produktů, které náleží do jednotlivých podkategorií. V ProductRatings se pro každý produkt nachází jeden řádek s průměrným hodnocením. Pokud produkt nebyl ohodnocen žádným uživatelem, hodnota v příslušném řádku je null.
 
 ## Technologie
