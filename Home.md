@@ -71,6 +71,8 @@ V Modulu Trainee.Catalogue jsou uloženy základní entity, které se týkají s
 
 Tabulka Reviews obsahuje seznam hodnocení produktů uživateli, jednotlivá hodnocení lze jednoznačně identifikovat pomocí UserId a ProductId. CategoryRelationships a ProductRatings jsou na úrovni databáze reprezentovány database view. CategoryRelationships obsahuje seznam vztahů otec-potomek mezi kategoriemi a umožňuje vypsání všech produktů, které náleží do jednotlivých podkategorií. V ProductRatings se pro každý produkt nachází jeden řádek s průměrným hodnocením. Pokud produkt nebyl ohodnocen žádným uživatelem, hodnota v příslušném řádku je null.
 
+V modulu Trainee.Business se navíc odehrává veškeré filtrování a stránkování. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
+
 ## Technologie
 
 Použité technologie – Backend
