@@ -76,8 +76,10 @@ V modulu Trainee.Business se navíc odehrává veškeré filtrování a stránko
 ## Technologie
 
 Použité technologie – Backend
+* C# a Dotnet Core
 * ASP.NET Core MVC 1.0.0
 * MSSQL Server
+* Python a Selenium – generování náhodných dat
 
 Použité technologie – Frontend
 * HTML 5
