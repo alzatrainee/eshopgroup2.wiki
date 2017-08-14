@@ -60,7 +60,7 @@ Alza.Core.Identity je upravenou verzí ASP.NET Identity. Umožňuje registraci, 
 ## Moduly Trainee.Core a Trainee.User
 Pro přístup k databázi je použit repository pattern. Repozitáře poskytují metody pro CRUD operace, které jsou následně využívány UserService a CountryService pro implementaci business logiky.
 
-![Schéma](http://i.imgur.com/cuoNGyI.png)
+![Schéma](http://svgshare.com/i/2_J.svg)
 
 Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachází v Identity profilu. Tabulka ProfileState obsahuje seznam stavů profilu – v aplikaci pracujeme se stavy "Complete" a "Incomplete" (pokud je profil neúplný, nelze odeslat objednávku), při rozšíření by bylo například možné přidat stav "Deleted". Tabulka Country obsahuje seznam většiny zemí.
 
