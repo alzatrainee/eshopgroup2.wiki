@@ -54,7 +54,7 @@ Další požadavky.
 # Návrh
 
 ## Moduly Alza.Core.Module a Alza.Core.Identity
-V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza.Core.Module obsahuje pouze [DTO](https://en.wikipedia.org/wiki/Data_transfer_object), určený pro předávání dat mezi service a controllery, který zároveň poskytuje informace o případných chybách. DTO jsme převedli do generické podoby AlzaAdminDTO<TObj>, což umožňuje přístup k datům bez nutného přetypování.
+V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza.Core.Module obsahuje pouze [DTO](https://en.wikipedia.org/wiki/Data_transfer_object), určený pro předávání dat mezi service a controllery, který zároveň poskytuje informace o případných chybách. DTO jsme převedli do generické podoby AlzaAdminDTO<TObj>, což umožňuje přístup k datům bez nutnsti přetypování.
 Alza.Core.Identity je upravenou verzí ASP.NET Identity. Umožňuje registraci, přihlášení a odhlášení uživatele, vyhledání dle e-mailu apod. Kromě toho je pro náš projekt důležitý parametr user.Id, pomocí něhož je ASP.NET profil navázán na UserProfile s dodatečnými údaji.
 
 ## Moduly Trainee.Core a Trainee.User
