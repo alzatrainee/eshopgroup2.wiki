@@ -92,8 +92,8 @@ Použité technologie – Frontend
 * CSS 3
 * SASS
 * Javascript
-*jQuery 2.2.0
- * * ajax
+* jQuery 2.2.0
+   * ajax
 * Typescript
 * Bootstrap Framework 3.3.7
 
