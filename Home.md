@@ -64,15 +64,21 @@ Pro přístup k databázi je použit repository pattern. Repozitáře poskytují
 
 Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachází v Identity profilu. Tabulka ProfileState obsahuje seznam stavů profilu – v aplikaci pracujeme se stavy "Complete" a "Incomplete" (pokud je profil neúplný, nelze odeslat objednávku), při rozšíření by bylo například možné přidat stav "Deleted". Tabulka Country obsahuje seznam většiny zemí.
 
-## Moduly Trainee.Catalogue a Trainee.Business
-V Modulu Trainee.Catalogue jsou uloženy základní entity, které se týkají samotných produktů; v modulu Trainee.Business jsou pak rozšiřující entity – Reviews, CategoryRelationships a ProductRatings.
+## Modul Trainee.Catalogue
+V Modulu Trainee.Catalogue jsou uloženy základní entity, které se týkají samotných produktů.
 
 ![svg](http://svgshare.com/i/2Zj.svg)
 
 Tabulka Reviews obsahuje seznam hodnocení produktů uživateli, jednotlivá hodnocení lze jednoznačně identifikovat pomocí UserId a ProductId. CategoryRelationships a ProductRatings jsou na úrovni databáze reprezentovány database view. CategoryRelationships obsahuje seznam vztahů otec-potomek mezi kategoriemi a umožňuje vypsání všech produktů, které náleží do jednotlivých podkategorií. V ProductRatings se pro každý produkt nachází jeden řádek s průměrným hodnocením. Pokud produkt nebyl ohodnocen žádným uživatelem, hodnota v příslušném řádku je null.
 
-V modulu Trainee.Business se navíc odehrává veškeré filtrování a stránkování. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
+## Modul Trainee.Business
+V modulu Trainee.Business se nachází entity, které reprezentují rozšířenou logiku mezi produkty a jinými moduly. Reviews a ProductRatings propojují uživatele a produkty skrz hodnocení produktu, CategoryRelationships umožňují přístup k stromu kategorií.
 
+Dále je zde poskytován přístup k filtrování, které probíhá na úrovni databáze. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
+
+Tento modul také umožňuje práci s košíkem a objednávkami a to jak pro anonymní, tak pro registrované uživatele. Košík je ke konkrétnímu uživateli vázán prostřednictvím VisitorId; jedná se o anonymní Guid, případně je rovno UserId. Pokud si anonymní uživatel uloží zboží do košíku a poté se přihlásí nebo registruje, toto zboží je mu přeneseno do košíku přihlášeného účtu. Jestliže si navíc do tohoto košíku uložil nějaké produkty při minulém přihlášení, může si tyto produkty ponechat nebo je smazat.
+
+Na stránce objednávky si poté lze vybrat různé způsoby doručení a platby. Pro registrované uživatele se odeslaná objednávka uloží a uživatel má možnost zobrazit si všechny své předešlé objednávky (včetně stavu) v detailu svého profilu.
 ## Technologie
 
 Použité technologie – Backend
@@ -87,6 +93,7 @@ Použité technologie – Frontend
 * SASS
 * Javascript
 * jQuery 2.2.0
+**  ajax
 * Typescript
 * Bootstrap Framework 3.3.7
 
