@@ -78,6 +78,11 @@ V modulu Trainee.Business se nachází entity, které reprezentují rozšířeno
 
 Dále je zde poskytován přístup k filtrování, které probíhá na úrovni databáze. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
 
+![svg](http://svgshare.com/i/2ma.svg)
+
+![svg](http://svgshare.com/i/2mm.svg)
+
+![svg](http://svgshare.com/i/2kZ.svg)
 Tento modul také umožňuje práci s košíkem a objednávkami a to jak pro anonymní, tak pro registrované uživatele. Košík je ke konkrétnímu uživateli vázán prostřednictvím VisitorId; jedná se o anonymní Guid, případně je rovno UserId. Pokud si anonymní uživatel uloží zboží do košíku a poté se přihlásí nebo registruje, toto zboží je mu přeneseno do košíku přihlášeného účtu. Jestliže si navíc do tohoto košíku uložil nějaké produkty při minulém přihlášení, může si tyto produkty ponechat nebo je smazat.
 
 Na stránce objednávky si poté lze vybrat různé způsoby doručení a platby. Pro registrované uživatele se odeslaná objednávka uloží a uživatel má možnost zobrazit si všechny své předešlé objednávky (včetně stavu) v detailu svého profilu.
