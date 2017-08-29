@@ -74,6 +74,8 @@ Tabulka Reviews obsahuje seznam hodnocení produktů uživateli, jednotlivá hod
 ## Modul Trainee.Business
 V modulu Trainee.Business se nachází entity, které reprezentují rozšířenou logiku mezi produkty a jinými moduly. Reviews a ProductRatings propojují uživatele a produkty skrz hodnocení produktu, CategoryRelationships umožňují přístup k stromu kategorií.
 
+![svg](http://svgshare.com/i/2mN.svg)
+
 Dále je zde poskytován přístup k filtrování, které probíhá na úrovni databáze. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
 
 Tento modul také umožňuje práci s košíkem a objednávkami a to jak pro anonymní, tak pro registrované uživatele. Košík je ke konkrétnímu uživateli vázán prostřednictvím VisitorId; jedná se o anonymní Guid, případně je rovno UserId. Pokud si anonymní uživatel uloží zboží do košíku a poté se přihlásí nebo registruje, toto zboží je mu přeneseno do košíku přihlášeného účtu. Jestliže si navíc do tohoto košíku uložil nějaké produkty při minulém přihlášení, může si tyto produkty ponechat nebo je smazat.
