@@ -78,7 +78,7 @@ V modulu Trainee.Business se nachází entity, které reprezentují rozšířeno
 
 ![svg](http://svgshare.com/i/2n7.svg)
 
-Dále je zde poskytován přístup k filtrování, které probíhá na úrovni databáze. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
+Dále je zde poskytován přístup k filtrování, které probíhá na úrovni databáze. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Filtorvání probíhá v databázi nad databázovým view CompleteProductsExtended, které na jednom řádku obsahuje všechna data, která přísluší dvojici produkt-autor (jelikož autoři jsou s knihami ve vztahu n:n). Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
 
 
 ![svg](http://svgshare.com/i/2mm.svg)
@@ -91,9 +91,10 @@ Na stránce objednávky si poté lze vybrat různé způsoby doručení a platby
 ## Technologie
 
 Použité technologie – Backend
-* C# a Dotnet Core
+* C# a .NET Core
 * ASP.NET Core MVC 1.0.0
 * MSSQL Server
+* Entity Framework Core, ADO.NET – komunikace s databází
 * Python a Selenium – generování náhodných dat
 
 Použité technologie – Frontend
