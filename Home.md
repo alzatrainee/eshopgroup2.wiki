@@ -76,7 +76,7 @@ V modulu Trainee.Business se nachází entity, které reprezentují rozšířeno
 
 ![svg](http://svgshare.com/i/2uP.svg)
 
-![svg](http://svgshare.com/i/2n7.svg)
+![svg](http://svgshare.com/i/2sp.svg)
 
 Dále je zde poskytován přístup k filtrování, které probíhá na úrovni databáze. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Filtorvání probíhá v databázi nad databázovým view CompleteProductsExtended, které na jednom řádku obsahuje všechna data, která přísluší dvojici produkt-autor (jelikož autoři jsou s knihami ve vztahu n:n). Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
 
