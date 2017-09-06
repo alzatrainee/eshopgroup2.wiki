@@ -115,7 +115,3 @@ Použité technologie – Frontend
    * ajax
 * Typescript
 * Bootstrap Framework 3.3.7
-
-# Implementace
-
-DOPLNIT
