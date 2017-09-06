@@ -98,6 +98,8 @@ Tento modul také umožňuje práci s košíkem a objednávkami a to jak pro ano
 ![svg](http://svgshare.com/i/2ti.svg)
 
 Na stránce objednávky si poté lze vybrat různé způsoby doručení a platby. Registrovaný uživatel má možnost zobrazit si všechny své předešlé objednávky (včetně jejich stavu) v detailu svého profilu.
+
+# Implementace
 ## Technologie
 
 Použité technologie – Backend
