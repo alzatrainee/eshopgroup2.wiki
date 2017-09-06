@@ -1,6 +1,6 @@
 # Úvod
 
-Tento dokument slouží jako dokumentace k projektu ESHOP pro TRAINEE program skupiny 2. Cílem projektu je vytvoření jednoduchého eshopu v rámci stáže ve společnosti Alza. Dokumentace je dělena do několika částí: Popis projektu, Požadavky zadavatele, Analýza a Návrh.
+Tento dokument slouží jako dokumentace k projektu ESHOP pro TRAINEE program skupiny 2. Cílem projektu je vytvoření jednoduchého eshopu v rámci stáže ve společnosti Alza. Dokumentace je dělena do několika částí: Popis projektu, Požadavky zadavatele, Analýza, Návrh a Implementace.
 
 # Popis projektu
 Naším cílem je vytvořit eshop zaměřený na prodej knih. Uživatel bude mít možnost registrovat se, přihlásit se a změnit své údaje; následně vyhledat knihy, přidat je do košíku a nakonec odeslat objednávku. Knihy budou setřízené do kategorií, aby bylo umožněno pohodlné vyhledávání a filtrování. Grafický design stránky by měl být jednoduchý a praktický, zaměřujeme se hlavně na funkčnost aplikace.
