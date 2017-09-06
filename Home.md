@@ -49,7 +49,7 @@ Další požadavky.
 
 # Analýza
 
- 
+![svg](http://svgshare.com/i/2tx.svg)
 
 # Návrh
 
