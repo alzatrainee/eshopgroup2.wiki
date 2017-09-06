@@ -80,14 +80,14 @@ V modulu Trainee.Business se nachází entity, které reprezentují rozšířeno
 
 Dále je zde poskytován přístup k filtrování, které probíhá na úrovni databáze. Data o filtrování jsou z controlleru do BusinessService odesílána pomocí QueryParametersWrapperu. Pokud je některý z parametrů null, rozumí se, že uživatel podle daného parametru nechce filtrovat. Filtorvání probíhá v databázi nad databázovým view CompleteProductsExtended, které na jednom řádku obsahuje všechna data, která přísluší dvojici produkt-autor (jelikož autoři jsou s knihami ve vztahu n:n). Po procesu filtrování jsou data zaslána do controlleru v QueryResultWrapperu. Toto probíhá v metodě GetProducts, ve které však produkty nemají přiřazená svá reviews, neboť by to příliš zpomalovalo výpočet a u seznamu všech produktů není třeba je zobrazovat. V metodě GetProduct už k produktu reviews přiřazena jsou.
 
-
+Speciálním případem filtrování je úvodní stránka. Business service poskytuje obecnou metodu pro filtrování produktů pro úvodní stránku, GetFrontPage. Pro snadnější používání této metody slouží metody GetFrontPageItem, GetActivePageItems a GetPageSlots. Správce eshopu si může na úrovni databáze vytvořit předdefinované objekty FrontPageItem, které obsahují konkrétní parametry metody GetFrontPage. FrontPageSlot je pak entita, která reprezentuje určitou část úvodní stránky a obsahuje odkaz na právě jeden zvolený FrontPageItem.
 ![svg](http://svgshare.com/i/2uv.svg)
 
 Tento modul také umožňuje práci s košíkem a objednávkami a to jak pro anonymní, tak pro registrované uživatele. Košík je ke konkrétnímu uživateli vázán prostřednictvím VisitorId; jedná se o anonymní Guid, případně je rovno UserId. Pokud si anonymní uživatel uloží zboží do košíku a poté se přihlásí nebo registruje, toto zboží je mu přeneseno do košíku přihlášeného účtu. Jestliže si navíc do tohoto košíku uložil nějaké produkty při minulém přihlášení, může si tyto produkty ponechat nebo je smazat. Metody pro tyto akce poskytuje OrderService.
 
 ![svg](http://svgshare.com/i/2ti.svg)
 
-Na stránce objednávky si poté lze vybrat různé způsoby doručení a platby. Pro registrované uživatele se odeslaná objednávka uloží a uživatel má možnost zobrazit si všechny své předešlé objednávky (včetně stavu) v detailu svého profilu.
+Na stránce objednávky si poté lze vybrat různé způsoby doručení a platby. Registrovaný uživatel má poté možnost zobrazit si všechny své předešlé objednávky (včetně jejich stavu) v detailu svého profilu.
 ## Technologie
 
 Použité technologie – Backend
