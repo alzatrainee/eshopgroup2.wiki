@@ -52,8 +52,10 @@ Další požadavky.
 
 # Analýza
 
-Projekt je rozdělen na základě Třívrstvé architektury aplikací na Prezentační vrstvu, Business vrstvu a DAL. 
+Projekt je rozdělen na základě Třívrstvé architektury aplikací na Prezentační vrstvu, skrze kterou může uživatel přistupovat k eshopu, Business vrstvu, která obsahuje aplikační logiku, a DAL (data access layer) určený pro přístup k databázi.
 ![svg](http://svgshare.com/i/2tx.svg)
+
+V původní verzi jsme pro přístup k databázi používali EF core; nicméně jsme narazili na několik problémů. EF core v tuto chvíli neumí zpracovat vztah many-to-many, není možná práce s databázovými view nebo table valued functions. Jelikož by obcházení těchto omezení bylo příliš pomalé anebo nemožné, rozhodli jsme se v některých částech aplikace (obzvláště v modulu Trainee.Business) použít obecnější ADO.NET.
 
 # Návrh
 
