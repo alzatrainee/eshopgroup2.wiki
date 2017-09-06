@@ -69,7 +69,7 @@ Alza.Core.Identity je upravenou verzí ASP.NET Identity. Umožňuje registraci, 
 ## Moduly Trainee.Core a Trainee.User
 ![Schéma](http://svgshare.com/i/2_J.svg)
 
-Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachází v Identity profilu. Tabulka ProfileState obsahuje seznam stavů profilu – v aplikaci pracujeme se stavy "Complete" a "Incomplete" (pokud je profil neúplný, nelze odeslat objednávku), při rozšíření by bylo například možné přidat stav "Deleted". Tabulka Country obsahuje seznam většiny zemí.
+Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachází v Identity profilu. Tabulka ProfileState obsahuje seznam stavů profilu – v aplikaci pracujeme se stavy "Complete" a "Incomplete" (pokud je profil neúplný, nelze odeslat objednávku), při rozšíření by bylo například možné přidat stav "Deleted". Tabulka Countries obsahuje seznam většiny zemí.
 
 ## Modul Trainee.Catalogue
 V Modulu Trainee.Catalogue jsou uloženy základní entity, které se týkají samotných produktů.
