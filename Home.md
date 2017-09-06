@@ -118,3 +118,16 @@ Použité technologie – Frontend
    * ajax
 * Typescript
 * Bootstrap Framework 3.3.7
+
+## Implementační detaily
+### Login
+K loginu je přistupováno nejčastěji jako k partial view, který je zobrazován pomocí javascriptu. Také je možné jej zobrazit na samostatné stránce (/Account/Login), avšak ve většině případů se na tuto stránku uživatel sám nedostane.
+
+### Košík
+Pro přidání produktu do košíku je použit ajax, který volá jednu z metody controlleru. Na samostatné stránce košíku je možné upravit množství objednaných produktů; výsledná hodnota je odeslána až poté, co uživatel danou hodnotu nemění.
+
+### Front page
+Produkty na úvodní stránce jsou zobrazovány pomocí View Component. Ta oproti Partial views umožňuje parametrizaci a umožňuje tedy snadnou obměnu zveřejněných produktů.
+
+### Responzivita
+Stránka je upravena tak, aby bylo umožněno pohodlné prohlížení na počítači, tabletu i mobilu. Veškerá funkčnost by měla být zachována pro všechna zařízení. Stránka byla otestována v prohlížečích: Google Chrome, Vivaldi a Microsoft Edge.
