@@ -13,9 +13,12 @@ Naším cílem je vytvořit eshop zaměřený na prodej knih. Uživatel bude mí
 
 Požadavky na funkcionalitu.
 
+- Registrace uživatelů
 - Přihlašování uživatelů
 - Odhlašování uživatelů
 - Změna údajů uživatele
+- Katalog produktů
+- Nákup produktů
 
 **U**sability
 
@@ -49,6 +52,7 @@ Další požadavky.
 
 # Analýza
 
+Projekt je rozdělen na základě Třívrstvé architektury aplikací na Prezentační vrstvu, Business vrstvu a DAL. 
 ![svg](http://svgshare.com/i/2tx.svg)
 
 # Návrh
