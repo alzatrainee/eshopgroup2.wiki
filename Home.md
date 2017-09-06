@@ -74,7 +74,7 @@ Funkcionalita produktů je dále rozšiřována v modulu Trainee.Business.
 ## Modul Trainee.Business
 V modulu Trainee.Business se nachází entity, které reprezentují rozšířenou logiku mezi produkty a jinými moduly. CategoryRelationships a ProductRatings jsou na úrovni databáze reprezentovány database view. CategoryRelationships obsahuje seznam vztahů otec-potomek mezi kategoriemi a umožňuje vypsání všech produktů, které náleží do jednotlivých podkategorií. V ProductRatings se pro každý produkt nachází jeden řádek s průměrným hodnocením. Pokud produkt nebyl ohodnocen žádným uživatelem, hodnota v příslušném řádku je null.
 
-![svg](http://svgshare.com/i/2mP.svg)
+![svg](http://svgshare.com/i/2uP.svg)
 
 ![svg](http://svgshare.com/i/2n7.svg)
 
