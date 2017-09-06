@@ -53,9 +53,12 @@ Další požadavky.
 # Analýza
 
 Projekt je rozdělen na základě Třívrstvé architektury aplikací na Prezentační vrstvu, skrze kterou může uživatel přistupovat k eshopu, Business vrstvu, která obsahuje aplikační logiku, a DAL (data access layer) určený pro přístup k databázi.
+
 ![svg](http://svgshare.com/i/2tx.svg)
 
-V původní verzi jsme pro přístup k databázi používali EF core; nicméně jsme narazili na několik problémů. EF core v tuto chvíli neumí zpracovat vztah many-to-many, není možná práce s databázovými view nebo table valued functions. Jelikož by obcházení těchto omezení bylo příliš pomalé anebo nemožné, rozhodli jsme se v některých částech aplikace (obzvláště v modulu Trainee.Business) použít obecnější ADO.NET.
+Pro přístup k databázi je použit repository pattern. Repozitáře poskytují metody pro CRUD operace, které jsou následně využívány UserService a CountryService pro implementaci business logiky. V původní verzi jsme pro přístup k databázi používali v repozitářích EF core; nicméně jsme narazili na několik problémů. EF core v tuto chvíli neumí zpracovat vztah many-to-many, není možná práce s databázovými view nebo table valued functions. Jelikož by obcházení těchto omezení bylo příliš pomalé anebo nemožné, rozhodli jsme se v některých částech aplikace (obzvláště v modulu Trainee.Business) použít obecnější ADO.NET.
+
+Jednotlivé moduly jsou logickým rozvrstvením aplikace. Modul Alza.Core.Identity zapouzdřuje registraci a přihlašování, při rozšíření eshopu by bylo možné pracovat s uživatelskými rolemi. Uživatelské profily jsou rozšířeny v modulu Trainee.User, kde se nachází pouze osobní data o uživateli bez zatížení logikou přihlašování. Modul Trainee.Core obsahuje entity, které by mohly být referencovány z několika modulů; v tuto chvíli pouze entita Country. Trainee.Catalogue obsahuje veškeré základní informace o produktech a jejich kategoriích, rozšiřující vztahy se však nacházejí v modulu Trainee.Business. Tento modul je také propojením modulu Trainee.Catalogue a Trainee.User. Na základě funkčnosti tento modul poskytuje dvě services – OrderService, která zapouzdřuje košík a objednávky, a BusinessService, která zapouzdřuje Reviews a filtrování.
 
 # Návrh
 
@@ -64,8 +67,6 @@ V těchto modulech se nachází kód částečně převzatý od zadavatele. Alza
 Alza.Core.Identity je upravenou verzí ASP.NET Identity. Umožňuje registraci, přihlášení a odhlášení uživatele, vyhledání dle e-mailu apod. Kromě toho je pro náš projekt důležitý parametr user.Id, pomocí něhož je ASP.NET profil navázán na UserProfile s dodatečnými údaji.
 
 ## Moduly Trainee.Core a Trainee.User
-Pro přístup k databázi je použit repository pattern. Repozitáře poskytují metody pro CRUD operace, které jsou následně využívány UserService a CountryService pro implementaci business logiky.
-
 ![Schéma](http://svgshare.com/i/2_J.svg)
 
 Tabulka UserProfile obsahuje údaje o uživatelském profilu, které se nenachází v Identity profilu. Tabulka ProfileState obsahuje seznam stavů profilu – v aplikaci pracujeme se stavy "Complete" a "Incomplete" (pokud je profil neúplný, nelze odeslat objednávku), při rozšíření by bylo například možné přidat stav "Deleted". Tabulka Country obsahuje seznam většiny zemí.
