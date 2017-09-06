@@ -85,7 +85,7 @@ Dále je zde poskytován přístup k filtrování, které probíhá na úrovni d
 
 Tento modul také umožňuje práci s košíkem a objednávkami a to jak pro anonymní, tak pro registrované uživatele. Košík je ke konkrétnímu uživateli vázán prostřednictvím VisitorId; jedná se o anonymní Guid, případně je rovno UserId. Pokud si anonymní uživatel uloží zboží do košíku a poté se přihlásí nebo registruje, toto zboží je mu přeneseno do košíku přihlášeného účtu. Jestliže si navíc do tohoto košíku uložil nějaké produkty při minulém přihlášení, může si tyto produkty ponechat nebo je smazat. Metody pro tyto akce poskytuje OrderService.
 
-![svg](http://svgshare.com/i/2kZ.svg)
+![svg](http://svgshare.com/i/2ti.svg)
 
 Na stránce objednávky si poté lze vybrat různé způsoby doručení a platby. Pro registrované uživatele se odeslaná objednávka uloží a uživatel má možnost zobrazit si všechny své předešlé objednávky (včetně stavu) v detailu svého profilu.
 ## Technologie
