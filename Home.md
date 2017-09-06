@@ -133,7 +133,7 @@ Pro přidání produktu do košíku je použit Ajax, který volá jednu z metod 
 Produkty na úvodní stránce jsou zobrazovány pomocí View Component. Ta oproti Partial views umožňuje parametrizaci a umožňuje tedy snadnou obměnu zveřejněných produktů.
 
 ### Responzivita
-Stránka je za použití Bootstrapu upravena tak, aby bylo umožněno pohodlné prohlížení na počítači, tabletu i mobilu. Veškerá funkčnost by měla být zachována pro všechna zařízení. Stránka byla otestována v prohlížečích Google Chrome, Vivaldi a Microsoft Edge.
+Stránka je za použití Bootstrapu upravena tak, aby bylo umožněno pohodlné prohlížení na počítači, tabletu i mobilu. Veškerá funkčnost by měla být zachována pro všechna zařízení. Stránka byla otestována v prohlížečích Google Chrome, Vivaldi a Microsoft Edge, Firefox.
 
 ### Cookies
 Technologie Cookies je využívána k přihlašování, zachování košíku a převodu anonymního košíku na přihlášeného uživatele. 
