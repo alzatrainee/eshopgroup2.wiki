@@ -116,8 +116,8 @@ Použité technologie – Frontend
 * Javascript
 * jQuery 2.2.0
    * ajax
-* Typescript
 * Bootstrap Framework 3.3.7
+
 
 ## Implementační detaily
 ### Login
