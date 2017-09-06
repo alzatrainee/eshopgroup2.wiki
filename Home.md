@@ -114,20 +114,26 @@ Použité technologie – Frontend
 * CSS 3
 * SASS
 * Javascript
-* jQuery 2.2.0
-   * ajax
+   * Loadash
+   * jQuery 2.2.0
+     * jQuery UI
+     * Bootstrap-select
+     * Ajax
 * Bootstrap Framework 3.3.7
 
 
 ## Implementační detaily
 ### Login
-K loginu je přistupováno nejčastěji jako k partial view, který je zobrazován pomocí javascriptu. Také je možné jej zobrazit na samostatné stránce (/Account/Login), avšak ve většině případů se na tuto stránku uživatel sám nedostane.
+K loginu je přistupováno nejčastěji jako k partial view, který je zobrazován pomocí Javascriptu. Také je možné jej zobrazit na samostatné stránce (/Account/Login), avšak ve většině případů se na tuto stránku uživatel sám nedostane.
 
 ### Košík
-Pro přidání produktu do košíku je použit ajax, který volá jednu z metody controlleru. Na samostatné stránce košíku je možné upravit množství objednaných produktů; výsledná hodnota je odeslána až poté, co uživatel danou hodnotu nemění.
+Pro přidání produktu do košíku je použit Ajax, který volá jednu z metod controlleru. Na samostatné stránce košíku je možné upravit množství objednaných produktů; výsledná hodnota je odeslána až poté, co uživatel 0,5 s danou hodnotu nemění (knihovna loadash).
 
 ### Front page
 Produkty na úvodní stránce jsou zobrazovány pomocí View Component. Ta oproti Partial views umožňuje parametrizaci a umožňuje tedy snadnou obměnu zveřejněných produktů.
 
 ### Responzivita
-Stránka je za použití Bootstrapu upravena tak, aby bylo umožněno pohodlné prohlížení na počítači, tabletu i mobilu. Veškerá funkčnost by měla být zachována pro všechna zařízení. Stránka byla otestována v prohlížečích: Google Chrome, Vivaldi a Microsoft Edge.
+Stránka je za použití Bootstrapu upravena tak, aby bylo umožněno pohodlné prohlížení na počítači, tabletu i mobilu. Veškerá funkčnost by měla být zachována pro všechna zařízení. Stránka byla otestována v prohlížečích Google Chrome, Vivaldi a Microsoft Edge.
+
+### Cookies
+Technologie Cookies je využívána k přihlašování, zachování košíku a převodu anonymního košíku na přihlášeného uživatele. 
